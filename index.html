@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ride Hailing App Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Ride Hailing App Demo (Uber/Ola)</h1>
+
+  <div class="app-container">
+    <div class="ride-controls">
+      <h2>Ride Operations</h2>
+      <button id="bookRideBtn">Book Ride</button>
+      <button id="cancelRideBtn">Cancel Ride</button>
+      <button id="rateRideBtn">Rate Ride</button>
+    </div>
+
+    <div class="fare-controls">
+      <h2>Fare Strategy</h2>
+      <select id="fareSelect">
+        <option value="normal">Normal Fare</option>
+        <option value="surge">Surge Pricing</option>
+        <option value="discount">Discount Fare</option>
+      </select>
+      <button id="calcFareBtn">Calculate Fare</button>
+      <p id="fareOutput"></p>
+    </div>
+
+    <div class="notifications">
+      <h2>Notifications (Observer)</h2>
+      <div id="notificationBox"></div>
+    </div>
+
+    <div class="history">
+      <h2>Command History</h2>
+      <ul id="commandHistory"></ul>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
